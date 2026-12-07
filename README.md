@@ -3,4 +3,5 @@
 **Name:** Arielle Holder
 
 ## How to Run
-
+```bash
+   python aggegrate.py
